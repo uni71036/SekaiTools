@@ -226,7 +226,7 @@ partial class SettingPageModel
 {
     private static string GetSettingPath()
     {
-        return Path.Combine(ResourceManager.DataBaseDir, "Data", "setting.json");
+        return Path.Combine(ResourceManager.DataBaseDir, "Data", "setting_new.json");
     }
 
     public void SaveSetting()
