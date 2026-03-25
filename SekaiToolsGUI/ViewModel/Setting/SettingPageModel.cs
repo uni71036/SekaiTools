@@ -95,19 +95,19 @@ public partial class SettingPageModel : ViewModelBase
 
     public string DialogFontFamily
     {
-        get => GetProperty("思源黑体 CN Bold");
+        get => GetProperty("思源黑体 CN Medium");
         set => SetProperty(value);
     }
 
     public string BannerFontFamily
     {
-        get => GetProperty("思源黑体 Medium");
+        get => GetProperty("思源黑体 CN Bold");
         set => SetProperty(value);
     }
 
     public string MarkerFontFamily
     {
-        get => GetProperty("思源黑体 Medium");
+        get => GetProperty("思源黑体 CN Bold");
         set => SetProperty(value);
     }
 

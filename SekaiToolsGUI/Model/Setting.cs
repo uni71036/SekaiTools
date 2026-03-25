@@ -45,9 +45,9 @@ public struct Setting
         TypewriterFadeTime = 50,
         TypewriterCharTime = 80,
 
-        DialogFontFamily = "思源黑体 CN Bold",
-        BannerFontFamily = "思源黑体 Medium",
-        MarkerFontFamily = "思源黑体 Medium",
+        DialogFontFamily = "思源黑体 CN Medium",
+        BannerFontFamily = "思源黑体 CN Bold",
+        MarkerFontFamily = "思源黑体 CN Bold",
 
         ExportLine1 = true,
         ExportLine2 = true,
